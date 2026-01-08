@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Section */
+.wiki-search-header {
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px solid #f1f1f1;
+  margin-bottom: 20px;
+}
+
+.wiki-logo {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  font-size: 16px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 580px;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+
+.search-input:focus {
+  box-shadow: 0 1px 6px rgba(32,33,36,0.2);
+}
+
+/* Results Container */
+.search-results {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Result Item - No spacing between internal elements */
+.result-item {
+  margin-bottom: 20px; /* Space only between different results */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title - Removed all margins */
+.result-title {
+  color: #1a0dab;
+  font-size: 19px;
+  text-decoration: none;
+  font-weight: 400;
+  margin: 0; 
+  padding: 0;
+  line-height: 1.2;
+}
+
+.result-title:hover {
+  text-decoration: underline;
+}
+
+/* URL - Removed all margins */
+.result-url {
+  color: #006621;
+  font-size: 14px;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  line-height: 1.2;
+}
+
+/* Description - Removed all margins */
+.link-description {
+  color: #4d5156;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Loading Spinner */
+#spinner {
+  margin-top: 20px;
+}
